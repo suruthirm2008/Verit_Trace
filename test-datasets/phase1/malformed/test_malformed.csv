@@ -1,0 +1,9 @@
+timestamp,host,account,source_ip,action,outcome,event_type,event_id,resource,details,case_id,record_origin,source_reference
+2026-12-22T03:30:05Z,WS-901,EMP-901,192.0.2.10,interactive_login,,login,BAD-01,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=1
+2026-12-22T03:30:05Z,WS-901,,192.0.2.10,interactive_login,success,login,BAD-02,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=2
+2026-13-45T99:00:00Z,WS-901,EMP-901,192.0.2.10,interactive_login,success,login,BAD-03,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=3
+2026-12-22T10:00:00,WS-901,EMP-901,192.0.2.10,interactive_login,success,login,BAD-04,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=4
+2026-12-22T03:30:05Z,WS-901,EMP-901,999.1.1.1,interactive_login,success,login,BAD-05,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=5
+2026-12-22T03:30:05Z,WS-901,EMP-901,192.0.2.10,interactive_login,maybe,login,BAD-06,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=6
+2026-12-22T03:30:05Z,WS-901,EMP-901,192.0.2.10,interactive_login,success,login,BAD-07,workstation,Fictional supplementary record for Phase 1 testing.,fae28314
+2026-12-22T03:30:05Z,WS-901,EMP-901,192.0.2.10,interactive_login,success,login,BAD-08,workstation,Fictional supplementary record for Phase 1 testing.,fae28314,supplementary_synthetic,malformed_test=8,EXTRA

@@ -1,0 +1,69 @@
+{
+  "case_id": "fae28314",
+  "case_title": "Unauthorized Access to Confidential Files",
+  "dataset_type": "synthetic_demo_evidence",
+  "schema_version": "1.0",
+  "note": "Fictional demonstration records only; not real forensic evidence.",
+  "records": [
+    {
+      "timestamp": "2026-12-22T03:30:05Z",
+      "host": "WS-901",
+      "source_ip": "192.0.2.10",
+      "action": "interactive_login",
+      "outcome": "success",
+      "event_type": "login",
+      "event_id": "BAD-01",
+      "resource": "workstation",
+      "details": "Fictional supplementary record for Phase 1 testing.",
+      "case_id": "fae28314",
+      "record_origin": "supplementary_synthetic",
+      "source_reference": "malformed_test=1"
+    },
+    {
+      "timestamp": "2026-12-22T03:30:05Z",
+      "host": "WS-901",
+      "account": "EMP-901",
+      "source_ip": "192.0.2.10",
+      "action": "interactive_login",
+      "outcome": null,
+      "event_type": "login",
+      "event_id": "BAD-02",
+      "resource": "workstation",
+      "details": "Fictional supplementary record for Phase 1 testing.",
+      "case_id": "fae28314",
+      "record_origin": "supplementary_synthetic",
+      "source_reference": "malformed_test=2"
+    },
+    {
+      "timestamp": 1766000000,
+      "host": "WS-901",
+      "account": "EMP-901",
+      "source_ip": "192.0.2.10",
+      "action": "interactive_login",
+      "outcome": "success",
+      "event_type": "login",
+      "event_id": "BAD-03",
+      "resource": "workstation",
+      "details": "Fictional supplementary record for Phase 1 testing.",
+      "case_id": "fae28314",
+      "record_origin": "supplementary_synthetic",
+      "source_reference": "malformed_test=3"
+    },
+    {
+      "timestamp": "2026-12-22T03:30:05Z",
+      "host": "WS-901",
+      "account": "EMP-901",
+      "source_ip": 12345,
+      "action": "interactive_login",
+      "outcome": "success",
+      "event_type": "login",
+      "event_id": "BAD-04",
+      "resource": "workstation",
+      "details": "Fictional supplementary record for Phase 1 testing.",
+      "case_id": "fae28314",
+      "record_origin": "supplementary_synthetic",
+      "source_reference": "malformed_test=4"
+    },
+    "not-an-object"
+  ]
+}

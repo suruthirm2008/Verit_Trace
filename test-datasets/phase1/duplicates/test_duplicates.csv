@@ -1,0 +1,6 @@
+timestamp,host,account,source_ip,action,outcome,event_type,event_id,resource,details,case_id,record_origin,source_reference
+2026-12-20T18:42:11Z,WS-104,EMP-204,203.0.113.24,interactive_login,failed,login,AUTH-1001,workstation,Failed authentication; synthetic demo event.,fae28314,original,original_csv_line=2;original_json_index=0
+2026-12-20T18:42:11Z,WS-104,EMP-204,203.0.113.24,interactive_login,failed,login,AUTH-1001,workstation,Failed authentication; synthetic demo event.,fae28314,original,original_csv_line=2;original_json_index=0
+2026-12-21T00:12:11+05:30,WS-104,EMP-204,203.0.113.24,interactive_login,failed,login,AUTH-1001,workstation,Failed authentication; synthetic demo event.,fae28314,original,original_csv_line=2;original_json_index=0
+2026-12-20T18:42:11Z,WS-104,EMP-204,203.0.113.24,interactive_login,success,login,AUTH-1001,workstation,Failed authentication; synthetic demo event.,fae28314,original,original_csv_line=2;original_json_index=0
+2026-12-20T18:42:12Z,WS-104,EMP-204,203.0.113.24,interactive_login,failed,login,AUTH-9901,workstation,Failed authentication; synthetic demo event.,fae28314,supplementary_synthetic,duplicate_test=5
